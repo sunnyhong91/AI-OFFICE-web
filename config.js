@@ -6,8 +6,8 @@
    ───────────────────────────────────────────────────────────── */
 window.AI_OFFICE_CONFIG = {
   // Google Identity Services 웹 클라이언트 ID (예: "123456789012-abc123.apps.googleusercontent.com")
-  GOOGLE_CLIENT_ID: "",
+  GOOGLE_CLIENT_ID: "571783373648-dtboi6t8j4trnliju0j8m68s5ockn1h4.apps.googleusercontent.com",
 
   // ai-office-relay (Render) 주소 — 끝에 / 없이 (예: "https://ai-office-relay.onrender.com")
-  API_BASE_URL: "",
+  API_BASE_URL: "https://ai-office-relay-6hsm.onrender.com",
 };
